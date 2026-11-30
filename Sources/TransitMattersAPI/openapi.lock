@@ -1,4 +1,4 @@
 repo=transitmatters/t-performance-dash
 path=server/openapi.json
 ref=main
-sha=c12eec00b8c5ccc059a6b4a9b3d108a8a6155dc1
+sha=c44385e240a0165c7ac42b951d87f3737efa3180
